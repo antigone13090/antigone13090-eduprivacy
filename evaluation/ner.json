@@ -1,0 +1,445 @@
+{
+  "ner_activé": true,
+  "documents": 14,
+  "annotées": 34,
+  "proposées": 39,
+  "exactes": 25,
+  "précision": 0.641,
+  "rappel": 0.7353,
+  "F1": 0.6849,
+  "détection_secondes": 40.7745,
+  "pic_tracemalloc_mio": 218.74,
+  "catégories": {
+    "ELEVE": {
+      "attendu": 5,
+      "exact": 4,
+      "proposé": 4
+    },
+    "CLASSE": {
+      "attendu": 3,
+      "exact": 2,
+      "proposé": 3
+    },
+    "PERSONNE": {
+      "attendu": 4,
+      "exact": 1,
+      "proposé": 4
+    },
+    "EMAIL": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "PARENT": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "TELEPHONE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "DATE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "LIEU": {
+      "proposé": 5,
+      "attendu": 1,
+      "exact": 1
+    },
+    "NAISSANCE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "AGE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "INE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "COMPTE": {
+      "attendu": 2,
+      "exact": 1,
+      "proposé": 1
+    },
+    "ADMINISTRATIF": {
+      "attendu": 2,
+      "exact": 1,
+      "proposé": 1
+    },
+    "ETABLISSEMENT": {
+      "proposé": 6,
+      "attendu": 1,
+      "exact": 1
+    },
+    "ENSEIGNANT": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "GROUPE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "MEDICAL": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "FAMILLE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "ADRESSE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "DISCIPLINE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "DUREE": {
+      "attendu": 1,
+      "exact": 1,
+      "proposé": 1
+    },
+    "INDIRECT": {
+      "attendu": 2,
+      "proposé": 1
+    }
+  },
+  "comparaison": {
+    "Original": {
+      "résidus": 34,
+      "documents_avec_résidu": 13,
+      "utilité_conservée": 22,
+      "utilité_totale": 22
+    },
+    "A": {
+      "résidus": 2,
+      "documents_avec_résidu": 2,
+      "utilité_conservée": 18,
+      "utilité_totale": 22
+    },
+    "B": {
+      "résidus": 2,
+      "documents_avec_résidu": 2,
+      "utilité_conservée": 18,
+      "utilité_totale": 22
+    },
+    "C": {
+      "résidus": 2,
+      "documents_avec_résidu": 2,
+      "utilité_conservée": 18,
+      "utilité_totale": 22
+    }
+  },
+  "détails": [
+    {
+      "id": "bulletin-01",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 2
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        }
+      }
+    },
+    {
+      "id": "copie-01",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 2
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        }
+      }
+    },
+    {
+      "id": "courrier-01",
+      "modes": {
+        "Original": {
+          "résidus": 3,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "administratif-01",
+      "modes": {
+        "Original": {
+          "résidus": 6,
+          "utilité_conservée": 2
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 0
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 0
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 0
+        }
+      }
+    },
+    {
+      "id": "tableau-01",
+      "modes": {
+        "Original": {
+          "résidus": 4,
+          "utilité_conservée": 3
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        }
+      }
+    },
+    {
+      "id": "bulletin-02",
+      "modes": {
+        "Original": {
+          "résidus": 3,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "medical-01",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "famille-01",
+      "modes": {
+        "Original": {
+          "résidus": 3,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "discipline-01",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "petit-effectif",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 0
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 0
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 0
+        }
+      }
+    },
+    {
+      "id": "copie-rare",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 1,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 1,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 1,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "contexte-rare",
+      "modes": {
+        "Original": {
+          "résidus": 1,
+          "utilité_conservée": 2
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 2
+        }
+      }
+    },
+    {
+      "id": "typo-ocr",
+      "modes": {
+        "Original": {
+          "résidus": 2,
+          "utilité_conservée": 1
+        },
+        "A": {
+          "résidus": 1,
+          "utilité_conservée": 1
+        },
+        "B": {
+          "résidus": 1,
+          "utilité_conservée": 1
+        },
+        "C": {
+          "résidus": 1,
+          "utilité_conservée": 1
+        }
+      }
+    },
+    {
+      "id": "temoin",
+      "modes": {
+        "Original": {
+          "résidus": 0,
+          "utilité_conservée": 3
+        },
+        "A": {
+          "résidus": 0,
+          "utilité_conservée": 3
+        },
+        "B": {
+          "résidus": 0,
+          "utilité_conservée": 3
+        },
+        "C": {
+          "résidus": 0,
+          "utilité_conservée": 3
+        }
+      }
+    }
+  ]
+}

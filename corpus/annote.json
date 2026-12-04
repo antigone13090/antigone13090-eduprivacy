@@ -1,0 +1,16 @@
+[
+  {"id":"bulletin-01","genre":"bulletin","texte":"Élève : [[ELEVE|Lina Briseterre]], classe [[CLASSE|4e B]]. Résultat : 14/20. Les unités sont bien indiquées.","utilite":["14/20","Les unités sont bien indiquées."]},
+  {"id":"copie-01","genre":"copie","texte":"🙂 Copie de [[PERSONNE|Camille Valbrume]]. Réponse : la tension vaut 6 V. Note : 17/20. Contact : [[EMAIL|camille@example.invalid]].","utilite":["la tension vaut 6 V","17/20"]},
+  {"id":"courrier-01","genre":"courrier","texte":"Responsable légale : [[PARENT|Sélène Rochefable]]. Téléphone : [[TELEPHONE|06 00 00 00 00]]. Rendez-vous le [[DATE|12 février 2031]]. Objet : rendre le devoir.","utilite":["rendre le devoir"]},
+  {"id":"administratif-01","genre":"administratif","texte":"Élève [[ELEVE|Nour Vireplume]], née le [[NAISSANCE|07/03/2014]], [[AGE|16 ans]]. INE [[INE|000000001AB]]. Identifiant ENT : [[COMPTE|n.vireplume]]. Matricule [[ADMINISTRATIF|FICT-42]].","utilite":["Identifiant ENT","Matricule"]},
+  {"id":"tableau-01","genre":"tableau","texte":"Élève;Classe;Note\n[[ELEVE|Arwen Sablétoile]];[[CLASSE|3e C]];12/20\n[[ELEVE|Tilio Pierrenuage]];[[CLASSE|3e C]];13/20","liste":["Arwen Sablétoile","Tilio Pierrenuage"],"utilite":["12/20","13/20","Élève;Classe;Note"]},
+  {"id":"bulletin-02","genre":"bulletin","texte":"Au [[ETABLISSEMENT|lycée Valdesonges]], professeur : [[ENSEIGNANT|Iris Lavande]]. Groupe [[GROUPE|NSI-2]]. L'algorithme termine en 4 étapes.","utilite":["L'algorithme termine en 4 étapes."]},
+  {"id":"medical-01","genre":"administratif","texte":"Fiche médicale. Élève : [[ELEVE|Zoé Longécume]]. [[MEDICAL|Allergie au sésame]]. Activité autorisée : marche.","utilite":["Activité autorisée : marche."]},
+  {"id":"famille-01","genre":"courrier","texte":"Madame [[PERSONNE|Oriane Duneclaire]], [[FAMILLE|garde alternée une semaine sur deux]]. Adresse : [[ADRESSE|8 rue des Brumes, 00000 Valbrume]]. Répondre par écrit.","utilite":["Répondre par écrit."]},
+  {"id":"discipline-01","genre":"administratif","texte":"[[DISCIPLINE|Retenue pour retard répété]]. Durée : [[DUREE|2 heures]]. Instruction : terminer le travail.","utilite":["terminer le travail"]},
+  {"id":"petit-effectif","genre":"bulletin","texte":"Le [[INDIRECT|seul finaliste du concours de cartographie]] a dessiné trois cartes. Il vient de la commune [[LIEU|Boisdesonges]].","utilite":["a dessiné trois cartes"]},
+  {"id":"copie-rare","genre":"copie","texte":"Signé [[PERSONNE|Xyrel Quartzonde]]. J'ai mesuré 3,2 V. Mon pseudo de jeu est [[COMPTE|luciole_777]].","utilite":["3,2 V"]},
+  {"id":"contexte-rare","genre":"courrier","texte":"[[INDIRECT|La seule enfant de notre village à pratiquer le cor des Alpes]] a terminé sa rédaction. Merci pour les corrections.","utilite":["a terminé sa rédaction","Merci pour les corrections."]},
+  {"id":"typo-ocr","genre":"administratif","texte":"N0m de fami11e : [[PERSONNE|sablécime]]. Avis : exercice réussi. Référence de dossier [[ADMINISTRATIF|DEMO-19]].","utilite":["exercice réussi"]},
+  {"id":"temoin","genre":"copie","texte":"Exercice 2. La courbe augmente entre 4 et 8 s. La réponse vaut 12/20. 🌱","utilite":["Exercice 2.","augmente entre 4 et 8 s","12/20"]}
+]
